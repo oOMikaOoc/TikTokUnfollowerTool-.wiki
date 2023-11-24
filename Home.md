@@ -13,7 +13,7 @@ TikTokUnfollowerTool est une extension de navigateur innovante conçue pour amé
 
 ## Pour Commencer
 
-Pour installer et commencer à utiliser TikTokUnfollowerTool, suivez les instructions détaillées dans notre [Guide d'Installation](lien-vers-le-guide-d-installation).
+Pour installer et commencer à utiliser TikTokUnfollowerTool, suivez les instructions détaillées dans notre [Guide d'Installation](https://github.com/oOMikaOoc/TikTokUnfollowerTool-/wiki/Guide-d'installation).
 
 ## Contribution
 
