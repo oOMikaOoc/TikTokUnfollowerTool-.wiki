@@ -4,7 +4,7 @@ Bienvenue sur le guide d'installation de TikTokUnfollowerTool, une extension de 
 
 ## Prérequis
 
-Avant de commencer, assurez-vous que vous utilisez une version récente de votre navigateur web (Google Chrome, Mozilla Firefox, etc.).
+Avant de commencer, assurez-vous que vous utilisez une version récente de votre navigateur web (Google Chrome.).
 
 ## Étapes d'Installation
 
