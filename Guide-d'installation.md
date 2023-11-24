@@ -10,7 +10,7 @@ Avant de commencer, assurez-vous que vous utilisez une version récente de votre
 
 ### Téléchargement de l'Extension
 
-1. **Téléchargez le Fichier d'Extension** : Rendez-vous sur la [page des releases](lien-vers-la-page-des-releases) de TikTokUnfollowerTool et téléchargez le dernier fichier `.zip` de l'extension.
+1. **Téléchargez le Fichier d'Extension** : Rendez-vous sur la [page des releases](https://github.com/oOMikaOoc/TikTokUnfollowerTool-/releases) de TikTokUnfollowerTool et téléchargez le dernier fichier `.zip` de l'extension.
 
 ### Installation sur Google Chrome
 
